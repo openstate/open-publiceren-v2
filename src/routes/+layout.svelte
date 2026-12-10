@@ -12,6 +12,8 @@
 	let { children } = $props();
 
 	afterNavigate((navigation) => {
+		if (navigation.shallow && navigation.type === 'goto') return;
+
 		// the initial page load is already tracked by the Matomo snippet in app.html
 		if (navigation.type === 'enter' || !navigation.to) return;
 
