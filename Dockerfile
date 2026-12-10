@@ -1,11 +1,11 @@
-FROM node:22-alpine AS build
+FROM node:26-alpine AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm install
 COPY . ./
 RUN npm run build
 
-FROM node:22-alpine
+FROM node:26-alpine
 LABEL maintainer="Open State Foundation <developers@openstate.eu>"
 WORKDIR /app
 COPY --from=build /app/build /app
