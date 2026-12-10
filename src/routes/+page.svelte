@@ -1,10 +1,10 @@
 <script lang="ts">
-	import Button from '$lib/components/button.svelte';
-	import hero from '$lib/assets/hero.svg';
-	import video from '$lib/assets/video.webm';
-	import videoPlaceholder from '$lib/assets/video-placeholder.png';
-	import videoCaptions from '$lib/assets/video-captions.vtt';
-	import Credits from '$lib/components/credits.svelte';
+	import Button from '#lib/components/button.svelte';
+	import hero from '#lib/assets/hero.svg';
+	import video from '#lib/assets/video.webm';
+	import videoPlaceholder from '#lib/assets/video-placeholder.png';
+	import videoCaptions from '#lib/assets/video-captions.vtt';
+	import Credits from '#lib/components/credits.svelte';
 
 	let { data } = $props();
 </script>

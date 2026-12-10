@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { page } from '$app/state';
 	import { PUBLIC_IS_WIP } from '$app/env/public';
-	import logo from '$lib/assets/logo.svg';
+	import logo from '#lib/assets/logo.svg';
 	import Button from './button.svelte';
 
 	const items = [

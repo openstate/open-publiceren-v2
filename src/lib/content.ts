@@ -28,7 +28,7 @@ export type Attributes = {
 export const isContentType = (value: string): value is ContentType =>
 	contentTypes.includes(value as ContentType);
 
-export const glob = import.meta.glob('$lib/content/**/*.md', { query: '?raw', import: 'default' });
+export const glob = import.meta.glob('#lib/content/**/*.md', { query: '?raw', import: 'default' });
 
 export async function getContent({ type, id }: { type: ContentType; id: string }) {
 	const path = `/src/lib/content/${type}/${id}.md`;

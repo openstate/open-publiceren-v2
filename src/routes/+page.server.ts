@@ -1,4 +1,4 @@
-import { getAllContent } from '$lib/content';
+import { getAllContent } from '#lib/content.ts';
 
 export async function load() {
 	return {

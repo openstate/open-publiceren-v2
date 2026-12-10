@@ -1,5 +1,5 @@
 import { error } from '@sveltejs/kit';
-import { getAllContent, getContent, isContentType, contentTypes } from '$lib/content';
+import { getAllContent, getContent, isContentType, contentTypes } from '#lib/content.ts';
 import type { PageServerLoad, EntryGenerator } from './$types';
 
 export const entries: EntryGenerator = () => {

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { quiz, type Quiz, type QuizResult } from '$lib/quiz';
-	import Button from '$lib/components/button.svelte';
+	import { quiz, type Quiz, type QuizResult } from '#lib/quiz.ts';
+	import Button from '#lib/components/button.svelte';
 	import { page } from '$app/state';
 	import type { Snapshot } from './$types';
 

@@ -3,11 +3,11 @@
 	import '../app.css';
 
 	import { afterNavigate } from '$app/navigation';
-	import favicon32 from '$lib/assets/favicon-32.png';
-	import favicon512 from '$lib/assets/favicon-512.png';
-	import NavBar from '$lib/components/nav-bar.svelte';
-	import Footer from '$lib/components/footer.svelte';
-	import Breadcrumbs from '$lib/components/breadcrumbs.svelte';
+	import favicon32 from '#lib/assets/favicon-32.png';
+	import favicon512 from '#lib/assets/favicon-512.png';
+	import NavBar from '#lib/components/nav-bar.svelte';
+	import Footer from '#lib/components/footer.svelte';
+	import Breadcrumbs from '#lib/components/breadcrumbs.svelte';
 
 	let { children } = $props();
 

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import Button from '$lib/components/button.svelte';
-	import Credits from '$lib/components/credits.svelte';
-	import { getTitleCase } from '$lib/util';
+	import Button from '#lib/components/button.svelte';
+	import Credits from '#lib/components/credits.svelte';
+	import { getTitleCase } from '#lib/util.ts';
 
 	let { data } = $props();
 </script>

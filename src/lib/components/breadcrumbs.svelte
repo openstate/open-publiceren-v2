@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { getTitleCase } from '$lib/util';
+	import { getTitleCase } from '#lib/util.ts';
 	import Button from './button.svelte';
 
 	const path = $derived(page.url.pathname.split('/').filter(Boolean));

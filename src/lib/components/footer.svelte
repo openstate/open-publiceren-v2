@@ -1,6 +1,6 @@
 <script lang="ts">
-	import logoForumStandaardisatie from '$lib/assets/logo-forum-standaardisatie.svg';
-	import logoOpenState from '$lib/assets/logo-open-state.svg';
+	import logoForumStandaardisatie from '#lib/assets/logo-forum-standaardisatie.svg';
+	import logoOpenState from '#lib/assets/logo-open-state.svg';
 </script>
 
 <footer class="border-t border-stone-300 text-stone-600">
