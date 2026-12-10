@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
-	import { PUBLIC_IS_WIP } from '$env/static/public';
+	import { PUBLIC_IS_WIP } from '$app/env/public';
 	import logo from '$lib/assets/logo.svg';
 	import Button from './button.svelte';
 

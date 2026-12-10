@@ -1,6 +1,6 @@
 import * as sitemap from 'super-sitemap/sveltekit';
 import type { RequestHandler } from '@sveltejs/kit';
-import { CORS_ORIGIN } from '$env/static/private';
+import { CORS_ORIGIN } from '$app/env/private';
 import { contentTypes, getAllContent } from '$lib/content';
 
 export const GET: RequestHandler = async () => {
