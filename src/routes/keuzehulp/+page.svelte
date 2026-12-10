@@ -82,7 +82,7 @@
 	let shareButtonText = $state('Advies delen');
 
 	function getHistoryLink() {
-		const url = new URL(page.url);
+		const url = new URL(page.url.href);
 		if (history.length === 0) {
 			url.searchParams.delete('h');
 		} else {
