@@ -23,10 +23,13 @@
 		"@tailwindcss/typography": "^0.5.20",
 		"@tailwindcss/vite": "^4.3.5",
 		"@types/node": "^26.6.11",
+		"cva": "beta",
 		"eslint": "^10.16.0",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-svelte": "^3.24.1",
+		"front-matter": "^4.0.2",
 		"globals": "^17.15.0",
+		"marked": "^18.4.1",
 		"prettier": "3.10.2",
 		"prettier-plugin-svelte": "^4.2.0",
 		"prettier-plugin-tailwindcss": "^0.8.1",
@@ -39,10 +42,7 @@
 		"vite": "^8.4.2"
 	},
 	"dependencies": {
-		"@fontsource-variable/work-sans": "^5.3.1",
-		"cva": "1.0.0-beta.4",
-		"front-matter": "^4.0.2",
-		"marked": "^18.4.1"
+		"@fontsource-variable/work-sans": "^5.3.1"
 	},
 	"imports": {
 		"#lib": "./src/lib/index.js",
